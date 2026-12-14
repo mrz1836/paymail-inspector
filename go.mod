@@ -1,6 +1,6 @@
 module github.com/mrz1836/paymail-inspector
 
-go 1.26.0
+go 1.26.12
 
 require (
 	github.com/bsv-blockchain/go-paymail v0.28.1
@@ -34,8 +34,8 @@ require (
 	github.com/spf13/cast v1.10.0 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/net v0.64.0 // indirect; pinned for GO-2026-7051 and GO-2026-7052, which no go-paymail release requires fixed yet
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
