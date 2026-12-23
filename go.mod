@@ -3,7 +3,7 @@ module github.com/mrz1836/paymail-inspector
 go 1.26.12
 
 require (
-	github.com/bsv-blockchain/go-paymail v0.28.2
+	github.com/bsv-blockchain/go-paymail v0.28.3
 	github.com/fatih/color v1.19.0
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/mrz1836/go-sanitize v1.6.2
@@ -15,7 +15,7 @@ require (
 )
 
 require (
-	github.com/bsv-blockchain/go-sdk v1.7.11 // indirect
+	github.com/bsv-blockchain/go-sdk v1.7.12 // indirect
 	github.com/cpuguy83/go-md2man/v2 v2.0.7 // indirect
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect

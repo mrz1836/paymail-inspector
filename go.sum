@@ -1,7 +1,7 @@
-github.com/bsv-blockchain/go-paymail v0.28.2 h1:b0sfNpxuo5lz3TrbVVrEhPyKYDLstlihe1aNweF2grs=
-github.com/bsv-blockchain/go-paymail v0.28.2/go.mod h1:i4Ec5pNoAup2MN2boeJK5+EjeS3HB4/B+4Bh4s5u+PU=
-github.com/bsv-blockchain/go-sdk v1.7.11 h1:BxOEFc4xr3I7UrNFJS6JsHJrDlLQxyEbuV3mzNEPYOk=
-github.com/bsv-blockchain/go-sdk v1.7.11/go.mod h1:Rptxx2R6x0ialh11BdoD2Y7jAdS85GsaWh/DxkeY0co=
+github.com/bsv-blockchain/go-paymail v0.28.3 h1:0grC+UOl/yeZLvjYsh4oniP6sVGKyF8jvRCbpcWc7fo=
+github.com/bsv-blockchain/go-paymail v0.28.3/go.mod h1:qV8PorjIW+DDABT3P4/i+YICxmpLZn5YdVmAKulEQRc=
+github.com/bsv-blockchain/go-sdk v1.7.12 h1:vHSCmVfRS9A37WQhB2rt1XNXxjdyxyEvezTWYrV67Xo=
+github.com/bsv-blockchain/go-sdk v1.7.12/go.mod h1:SWSL3PVX9LhH8/z4est2yq41PESE28jPS2pxA4osxaw=
 github.com/cpuguy83/go-md2man/v2 v2.0.6/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
 github.com/cpuguy83/go-md2man/v2 v2.0.7 h1:zbFlGlXEAKlwXpmvle3d8Oe3YnkKIK4xSRTd3sHPnBo=
 github.com/cpuguy83/go-md2man/v2 v2.0.7/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
